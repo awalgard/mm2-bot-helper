@@ -837,7 +837,7 @@ local function createLoadingMenu()
     status.Size = UDim2.new(1, -36, 0, 22)
     status.BackgroundTransparency = 1
     status.Font = Enum.Font.GothamMedium
-    status.Text = "Загрузка валют..."
+    status.Text = "Loading values..."
     status.TextColor3 = Color3.fromRGB(255, 255, 255)
     status.TextTransparency = 0
     status.TextStrokeTransparency = 1
